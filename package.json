@@ -1,0 +1,30 @@
+{
+  "name": "datadog-skills",
+  "version": "0.1.0",
+  "description": "Progressively disclosed Datadog observability, instrumentation, and operations knowledge base (OKF v0.3) with first-class OMP and Pi integration",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AvogadroSG1/datadog-skills.git"
+  },
+  "keywords": [
+    "pi-package",
+    "omp-plugin",
+    "datadog",
+    "observability",
+    "skills"
+  ],
+  "omp": {
+    "extensions": [
+      "./extensions/datadog-skills.ts"
+    ]
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/datadog-skills.ts"
+    ],
+    "skills": [
+      "./SKILL.md"
+    ]
+  }
+}
