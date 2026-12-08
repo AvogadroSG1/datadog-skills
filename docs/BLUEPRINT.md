@@ -95,7 +95,7 @@ datadog-skills/
 │   └── BLUEPRINT.md                     # This architecture blueprint
 ├── hooks/
 │   ├── README.md                        # Claude Code & Codex setup docs
-│   ├── hooks.json                       # Unified APM-discovered hook manifest
+│   ├── hooks.json                       # Unified hook manifest (discovered in an APM dependency install)
 │   ├── datadog_skills_hook.py           # Stdlib-only Python 3 trigger & Usage Log hook
 │   └── examples/
 │       ├── claude-settings.json         # Manual Claude Code settings.json snippet
@@ -148,7 +148,7 @@ datadog-skills/
 
 `datadog-skills` ships two zero-external-dependency integrations sharing identical Datadog workspace detection, polyglot fallback rules, bash read-command filters, and JSONL Usage Log schema:
 
-- **Claude Code & OpenAI Codex**: [`hooks/datadog_skills_hook.py`](../hooks/datadog_skills_hook.py) + [`hooks/hooks.json`](../hooks/hooks.json) + [`apm.yml`](../apm.yml).
+- **Claude Code & OpenAI Codex**: [`hooks/datadog_skills_hook.py`](../hooks/datadog_skills_hook.py) + [`hooks/hooks.json`](../hooks/hooks.json) (discovered in an APM dependency install; see [`hooks/README.md`](../hooks/README.md) for install commands) + [`apm.yml`](../apm.yml).
 - **OMP & Pi**: [`extensions/datadog-skills.ts`](../extensions/datadog-skills.ts) + [`package.json`](../package.json).
 
 ### Trigger Markers
